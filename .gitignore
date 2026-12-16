@@ -1,2 +1,9 @@
 /node_modules
 /.idea/pruebaTecnica.iml
+/.idea/.gitignore
+/.idea/.name
+/.idea/jsLibraryMappings.xml
+/.idea/misc.xml
+/.idea/modules.xml
+/.idea/inspectionProfiles/Project_Default.xml
+/.idea/vcs.xml
